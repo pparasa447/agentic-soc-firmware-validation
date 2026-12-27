@@ -83,3 +83,7 @@ The MCP stdio server exposes check_samples and check_lifecycle over supplied JSO
 ## Scope and license
 
 Independent engineering portfolio under the [MIT license](LICENSE). No proprietary silicon details, real boot control, firmware flashing or power policy changes. Hardware qualification requires authorized DUT measurements and target-specific limits.
+
+## Docker, Kubernetes and AWS
+
+Check simulated power faults, boot and resume regressions as a non-root batch job. [Run locally or deploy to Amazon EKS through ECR](deploy/README.md). The GitHub workflow builds and tests the container without cloud credentials. AWS execution is opt-in.

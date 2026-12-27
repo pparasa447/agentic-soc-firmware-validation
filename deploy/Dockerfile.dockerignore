@@ -1,0 +1,8 @@
+**
+!soc/*.py
+!examples/cold.json
+!examples/warm.json
+!examples/deep.json
+!examples/s2idle.json
+!examples/slow-resume.json
+!deploy/check.py
