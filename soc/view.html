@@ -1,0 +1,43 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SoC validation • Trace review</title>
+<style>
+body{margin:4vh auto;padding:0 5%;max-width:1020px;background:#f3f6fa;color:#172941;font:16px/1.5 system-ui}
+header,nav{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}
+strong{color:#00675d;letter-spacing:.12em}h1{letter-spacing:-.04em;margin:.2em 0}
+select,button{font:inherit;padding:.45em .8em;border:1px solid #bbcbd6;background:white;border-radius:7px}
+article{margin:18px 0;padding:22px;background:white;border-radius:12px;overflow:auto}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}
+td,th{text-align:left;padding:9px 12px;border-bottom:1px solid #dae3ea;white-space:nowrap}
+.bad{background:#fff1e8;color:#942e0b}b{padding:7px 12px;border-radius:5px;background:#e2edf6}
+small{color:#435670}p{margin:.5em 0}
+</style>
+<header><div><strong>PLATFORM LAB</strong><h1>SoC trace review</h1></div><label>Run <select id="run"></select></label></header>
+<article><nav><b id="status"></b><small id="source"></small></nav><div id="info"></div></article>
+<nav><h2>Evidence</h2><label><input type="checkbox" id="only"> Flagged rows only</label></nav>
+<article><table id="rows"></table></article>
+<script>
+const reports=REPORTDATA;
+const el=id=>document.getElementById(id);
+function put(parent,tag,value){let e=document.createElement(tag);e.textContent=value;parent.append(e);return e}
+reports.forEach(([name],i)=>put(el('run'),'option',name).value=i);
+function draw(){
+ const [name,r,items]=reports[+el('run').value], table=el('rows'), info=el('info');
+ el('status').textContent=r.status;el('status').className=r.status==='FAIL'?'bad':'';
+ el('source').textContent=r.source+' • '+items.length+' samples';
+ table.replaceChildren();info.replaceChildren();
+ if(r.timeline)for(let step of r.timeline){let item=items.find(x=>x.stage===step.stage);if(item){item.delta_ms=step.delta_ms;item.budget_ms=step.budget_ms}}
+ for(let [k,v] of Object.entries(r.metrics||{}))put(info,'p',k+'   '+v);
+ for(let [k,v] of Object.entries(r.stats||{}))put(info,'p',k+'   ·   mean '+v.avg+'   /   peak '+v.peak);
+ if(r.missing.length)put(info,'p','Missing: '+r.missing.join(', '));
+ for(let f of r.findings)put(info,'p',f.code+' '+(f.stage||'')+' • rows '+f.rows.join(', '));
+ for(let n of r.notes)put(info,'p',n);
+ const keys=Array.from(new Set(items.flatMap(Object.keys))), head=table.insertRow();
+ for(let k of ['Row',...keys])put(head,'th',k);
+ const flags=new Set(r.findings.flatMap(f=>f.rows));
+ items.forEach((item,i)=>{if(el('only').checked&&!flags.has(i+1))return;
+ const tr=table.insertRow();if(flags.has(i+1))tr.className='bad';
+ for(let v of [i+1,...keys.map(k=>item[k]??'—')])put(tr,'td',v)});
+ if(table.rows.length===1)put(table.insertRow(),'td','No flagged rows');
+}
+el('run').onchange=()=>{el('only').checked=false;draw()};el('only').onchange=draw;draw();
+</script></html>

@@ -1,0 +1,42 @@
+{
+  "source": "synthetic",
+  "flow": "s2idle",
+  "events": [
+    {
+      "stage": "suspend",
+      "ms": 0
+    },
+    {
+      "stage": "freeze",
+      "ms": 166
+    },
+    {
+      "stage": "devices_suspended",
+      "ms": 499
+    },
+    {
+      "stage": "wake_armed",
+      "ms": 599
+    },
+    {
+      "stage": "idle_loop",
+      "ms": 765
+    },
+    {
+      "stage": "wake",
+      "ms": 10765
+    },
+    {
+      "stage": "devices_resumed",
+      "ms": 11265
+    },
+    {
+      "stage": "thaw",
+      "ms": 11431
+    },
+    {
+      "stage": "health_ok",
+      "ms": 12097
+    }
+  ]
+}

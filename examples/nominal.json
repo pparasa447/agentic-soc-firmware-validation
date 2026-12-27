@@ -1,0 +1,366 @@
+{
+  "source": "model",
+  "case": "nominal",
+  "rows": [
+    {
+      "ms": 0,
+      "busy_pct": 2,
+      "request_mhz": 800,
+      "mhz": 800,
+      "zone_c": 45.0,
+      "watts": 3.06,
+      "state": "C0"
+    },
+    {
+      "ms": 100,
+      "busy_pct": 2,
+      "request_mhz": 800,
+      "mhz": 800,
+      "zone_c": 44.91,
+      "watts": 3.06,
+      "state": "C0"
+    },
+    {
+      "ms": 200,
+      "busy_pct": 2,
+      "request_mhz": 800,
+      "mhz": 800,
+      "zone_c": 44.83,
+      "watts": 0.4,
+      "state": "C6"
+    },
+    {
+      "ms": 300,
+      "busy_pct": 2,
+      "request_mhz": 800,
+      "mhz": 800,
+      "zone_c": 44.66,
+      "watts": 0.4,
+      "state": "C6"
+    },
+    {
+      "ms": 400,
+      "busy_pct": 2,
+      "request_mhz": 800,
+      "mhz": 800,
+      "zone_c": 44.5,
+      "watts": 0.4,
+      "state": "C6"
+    },
+    {
+      "ms": 500,
+      "busy_pct": 95,
+      "request_mhz": 3200,
+      "mhz": 1600,
+      "zone_c": 44.34,
+      "watts": 10.39,
+      "state": "C0"
+    },
+    {
+      "ms": 600,
+      "busy_pct": 95,
+      "request_mhz": 3200,
+      "mhz": 2400,
+      "zone_c": 44.48,
+      "watts": 16.68,
+      "state": "C0"
+    },
+    {
+      "ms": 700,
+      "busy_pct": 95,
+      "request_mhz": 3200,
+      "mhz": 3200,
+      "zone_c": 44.81,
+      "watts": 25.07,
+      "state": "C0"
+    },
+    {
+      "ms": 800,
+      "busy_pct": 95,
+      "request_mhz": 3200,
+      "mhz": 3200,
+      "zone_c": 45.39,
+      "watts": 25.07,
+      "state": "C0"
+    },
+    {
+      "ms": 900,
+      "busy_pct": 95,
+      "request_mhz": 3200,
+      "mhz": 3200,
+      "zone_c": 45.95,
+      "watts": 25.07,
+      "state": "C0"
+    },
+    {
+      "ms": 1000,
+      "busy_pct": 95,
+      "request_mhz": 3200,
+      "mhz": 3200,
+      "zone_c": 46.51,
+      "watts": 25.07,
+      "state": "C0"
+    },
+    {
+      "ms": 1100,
+      "busy_pct": 95,
+      "request_mhz": 3200,
+      "mhz": 3200,
+      "zone_c": 47.05,
+      "watts": 25.07,
+      "state": "C0"
+    },
+    {
+      "ms": 1200,
+      "busy_pct": 95,
+      "request_mhz": 3200,
+      "mhz": 3200,
+      "zone_c": 47.59,
+      "watts": 25.07,
+      "state": "C0"
+    },
+    {
+      "ms": 1300,
+      "busy_pct": 95,
+      "request_mhz": 3200,
+      "mhz": 3200,
+      "zone_c": 48.11,
+      "watts": 25.07,
+      "state": "C0"
+    },
+    {
+      "ms": 1400,
+      "busy_pct": 95,
+      "request_mhz": 3200,
+      "mhz": 3200,
+      "zone_c": 48.63,
+      "watts": 25.07,
+      "state": "C0"
+    },
+    {
+      "ms": 1500,
+      "busy_pct": 95,
+      "request_mhz": 3200,
+      "mhz": 3200,
+      "zone_c": 49.14,
+      "watts": 25.07,
+      "state": "C0"
+    },
+    {
+      "ms": 1600,
+      "busy_pct": 95,
+      "request_mhz": 3200,
+      "mhz": 3200,
+      "zone_c": 49.63,
+      "watts": 25.07,
+      "state": "C0"
+    },
+    {
+      "ms": 1700,
+      "busy_pct": 95,
+      "request_mhz": 3200,
+      "mhz": 3200,
+      "zone_c": 50.12,
+      "watts": 25.07,
+      "state": "C0"
+    },
+    {
+      "ms": 1800,
+      "busy_pct": 95,
+      "request_mhz": 3200,
+      "mhz": 3200,
+      "zone_c": 50.6,
+      "watts": 25.07,
+      "state": "C0"
+    },
+    {
+      "ms": 1900,
+      "busy_pct": 95,
+      "request_mhz": 3200,
+      "mhz": 3200,
+      "zone_c": 51.07,
+      "watts": 25.07,
+      "state": "C0"
+    },
+    {
+      "ms": 2000,
+      "busy_pct": 95,
+      "request_mhz": 3200,
+      "mhz": 3200,
+      "zone_c": 51.54,
+      "watts": 25.07,
+      "state": "C0"
+    },
+    {
+      "ms": 2100,
+      "busy_pct": 95,
+      "request_mhz": 3200,
+      "mhz": 3200,
+      "zone_c": 51.99,
+      "watts": 25.07,
+      "state": "C0"
+    },
+    {
+      "ms": 2200,
+      "busy_pct": 95,
+      "request_mhz": 3200,
+      "mhz": 3200,
+      "zone_c": 52.44,
+      "watts": 25.07,
+      "state": "C0"
+    },
+    {
+      "ms": 2300,
+      "busy_pct": 95,
+      "request_mhz": 3200,
+      "mhz": 3200,
+      "zone_c": 52.88,
+      "watts": 25.07,
+      "state": "C0"
+    },
+    {
+      "ms": 2400,
+      "busy_pct": 95,
+      "request_mhz": 3200,
+      "mhz": 3200,
+      "zone_c": 53.31,
+      "watts": 25.07,
+      "state": "C0"
+    },
+    {
+      "ms": 2500,
+      "busy_pct": 2,
+      "request_mhz": 800,
+      "mhz": 2400,
+      "zone_c": 53.73,
+      "watts": 3.29,
+      "state": "C0"
+    },
+    {
+      "ms": 2600,
+      "busy_pct": 2,
+      "request_mhz": 800,
+      "mhz": 1600,
+      "zone_c": 53.49,
+      "watts": 3.16,
+      "state": "C0"
+    },
+    {
+      "ms": 2700,
+      "busy_pct": 2,
+      "request_mhz": 800,
+      "mhz": 800,
+      "zone_c": 53.25,
+      "watts": 0.4,
+      "state": "C6"
+    },
+    {
+      "ms": 2800,
+      "busy_pct": 2,
+      "request_mhz": 800,
+      "mhz": 800,
+      "zone_c": 52.94,
+      "watts": 0.4,
+      "state": "C6"
+    },
+    {
+      "ms": 2900,
+      "busy_pct": 2,
+      "request_mhz": 800,
+      "mhz": 800,
+      "zone_c": 52.62,
+      "watts": 0.4,
+      "state": "C6"
+    },
+    {
+      "ms": 3000,
+      "busy_pct": 2,
+      "request_mhz": 800,
+      "mhz": 800,
+      "zone_c": 52.32,
+      "watts": 0.4,
+      "state": "C6"
+    },
+    {
+      "ms": 3100,
+      "busy_pct": 2,
+      "request_mhz": 800,
+      "mhz": 800,
+      "zone_c": 52.02,
+      "watts": 0.4,
+      "state": "C6"
+    },
+    {
+      "ms": 3200,
+      "busy_pct": 2,
+      "request_mhz": 800,
+      "mhz": 800,
+      "zone_c": 51.73,
+      "watts": 0.4,
+      "state": "C6"
+    },
+    {
+      "ms": 3300,
+      "busy_pct": 2,
+      "request_mhz": 800,
+      "mhz": 800,
+      "zone_c": 51.44,
+      "watts": 0.4,
+      "state": "C6"
+    },
+    {
+      "ms": 3400,
+      "busy_pct": 2,
+      "request_mhz": 800,
+      "mhz": 800,
+      "zone_c": 51.15,
+      "watts": 0.4,
+      "state": "C6"
+    },
+    {
+      "ms": 3500,
+      "busy_pct": 2,
+      "request_mhz": 800,
+      "mhz": 800,
+      "zone_c": 50.87,
+      "watts": 0.4,
+      "state": "C6"
+    },
+    {
+      "ms": 3600,
+      "busy_pct": 2,
+      "request_mhz": 800,
+      "mhz": 800,
+      "zone_c": 50.6,
+      "watts": 0.4,
+      "state": "C6"
+    },
+    {
+      "ms": 3700,
+      "busy_pct": 2,
+      "request_mhz": 800,
+      "mhz": 800,
+      "zone_c": 50.33,
+      "watts": 0.4,
+      "state": "C6"
+    },
+    {
+      "ms": 3800,
+      "busy_pct": 2,
+      "request_mhz": 800,
+      "mhz": 800,
+      "zone_c": 50.07,
+      "watts": 0.4,
+      "state": "C6"
+    },
+    {
+      "ms": 3900,
+      "busy_pct": 2,
+      "request_mhz": 800,
+      "mhz": 800,
+      "zone_c": 49.81,
+      "watts": 0.4,
+      "state": "C6"
+    }
+  ]
+}

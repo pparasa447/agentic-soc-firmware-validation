@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agentic-soc-firmware-validation"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.optional-dependencies]
+ai = ["langgraph>=1,<2"]
+mcp = ["mcp>=1.20,<2"]
+test = ["pytest>=8,<10"]
+
+[project.scripts]
+soc-check = "soc.__main__:main"
+
+[tool.setuptools]
+packages = ["soc"]
+
+[tool.setuptools.package-data]
+soc = ["view.html"]

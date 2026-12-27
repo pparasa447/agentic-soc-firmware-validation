@@ -1,0 +1,42 @@
+{
+  "source": "synthetic",
+  "flow": "warm",
+  "events": [
+    {
+      "stage": "reboot",
+      "ms": 0
+    },
+    {
+      "stage": "shutdown_complete",
+      "ms": 1000
+    },
+    {
+      "stage": "reset",
+      "ms": 1166
+    },
+    {
+      "stage": "firmware",
+      "ms": 1666
+    },
+    {
+      "stage": "memory_ready",
+      "ms": 2666
+    },
+    {
+      "stage": "bootloader",
+      "ms": 3332
+    },
+    {
+      "stage": "kernel",
+      "ms": 3832
+    },
+    {
+      "stage": "drivers_ready",
+      "ms": 5165
+    },
+    {
+      "stage": "userspace_ready",
+      "ms": 6831
+    }
+  ]
+}

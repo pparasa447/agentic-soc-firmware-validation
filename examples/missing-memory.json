@@ -1,0 +1,38 @@
+{
+  "source": "synthetic",
+  "flow": "cold",
+  "events": [
+    {
+      "stage": "power_on",
+      "ms": 0
+    },
+    {
+      "stage": "power_good",
+      "ms": 166
+    },
+    {
+      "stage": "reset_release",
+      "ms": 266
+    },
+    {
+      "stage": "firmware",
+      "ms": 766
+    },
+    {
+      "stage": "bootloader",
+      "ms": 2432
+    },
+    {
+      "stage": "kernel",
+      "ms": 2932
+    },
+    {
+      "stage": "drivers_ready",
+      "ms": 4265
+    },
+    {
+      "stage": "userspace_ready",
+      "ms": 5931
+    }
+  ]
+}

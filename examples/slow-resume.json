@@ -1,0 +1,46 @@
+{
+  "source": "synthetic",
+  "flow": "deep",
+  "events": [
+    {
+      "stage": "suspend",
+      "ms": 0
+    },
+    {
+      "stage": "freeze",
+      "ms": 166
+    },
+    {
+      "stage": "devices_suspended",
+      "ms": 499
+    },
+    {
+      "stage": "wake_armed",
+      "ms": 599
+    },
+    {
+      "stage": "platform_sleep",
+      "ms": 765
+    },
+    {
+      "stage": "wake",
+      "ms": 10765
+    },
+    {
+      "stage": "platform_restore",
+      "ms": 11098
+    },
+    {
+      "stage": "devices_resumed",
+      "ms": 11598
+    },
+    {
+      "stage": "thaw",
+      "ms": 11764
+    },
+    {
+      "stage": "health_ok",
+      "ms": 14930
+    }
+  ]
+}

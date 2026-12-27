@@ -1,0 +1,47 @@
+{
+  "source": "linux",
+  "rows": [
+    {
+      "ms": 250,
+      "busy_pct": 1.75,
+      "mhz": null,
+      "zone_c": null,
+      "watts": null
+    },
+    {
+      "ms": 502,
+      "busy_pct": 0.44,
+      "mhz": null,
+      "zone_c": null,
+      "watts": null
+    },
+    {
+      "ms": 753,
+      "busy_pct": 1.32,
+      "mhz": null,
+      "zone_c": null,
+      "watts": null
+    },
+    {
+      "ms": 1005,
+      "busy_pct": 1.75,
+      "mhz": null,
+      "zone_c": null,
+      "watts": null
+    },
+    {
+      "ms": 1256,
+      "busy_pct": 1.32,
+      "mhz": null,
+      "zone_c": null,
+      "watts": null
+    },
+    {
+      "ms": 1507,
+      "busy_pct": 0.88,
+      "mhz": null,
+      "zone_c": null,
+      "watts": null
+    }
+  ]
+}
